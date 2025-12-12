@@ -7,7 +7,7 @@
     "start": "docusaurus start",
     "build": "docusaurus build",
     "swizzle": "docusaurus swizzle",
-    "deploy": "GIT_USER=hasnainahmed CURRENT_BRANCH=main USE_SSH=true npm run build && gh-pages -d build",
+    "deploy": "GIT_USER=HASNAIN-X-AHMED CURRENT_BRANCH=main USE_SSH=true npm run build && gh-pages -d build",
     "clear": "docusaurus clear",
     "serve": "docusaurus serve",
     "write-translations": "docusaurus write-translations",

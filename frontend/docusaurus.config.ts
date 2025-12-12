@@ -18,12 +18,12 @@ const config: Config = {
   url: 'https://your-username.github.io', // Replace with your GitHub Pages URL
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
-  baseUrl: '/physical_ai_humanoid_ai_robotics/', // Change this to match your repo name
+  baseUrl: '/Hacktakon_PhysicalAI_And_HumanoidAI_Robotics/', // Change this to match your repo name
 
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.
-  organizationName: 'hasnainahmed', // Usually your GitHub org/user name.
-  projectName: 'physical_ai_humanoid_ai_robotics', // Usually your repo name.
+  organizationName: 'HASNAIN-X-AHMED', // Usually your GitHub org/user name.
+  projectName: 'Hacktakon_PhysicalAI_And_HumanoidAI_Robotics', // Usually your repo name.
 
   onBrokenLinks: 'throw',
 
